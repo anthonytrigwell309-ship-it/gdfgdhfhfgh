@@ -1,26 +1,35 @@
-# How often the balances refresh (20 ticks = 1 second)
-update-interval-ticks: 20
+# VexOverhead config
+# After editing, run /overhead reload
 
-# What shows above the head. Colors use & codes.
-# Placeholders: %money%  %player%
-format: "&a&l$&f%money%"
+# Lines shown above the head, top to bottom. Colors use & codes.
+# Placeholders: %rank%  %player%  %money%  %prefix%
+lines:
+  - "&b&l%rank%"
+  - "&f%player%"
+  - "&a&l$&f%money%"
 
-# true = 1.5K / 2.3M / 4B,  false = full number like 1,500,000
+# Shown for %rank% if no rank is found for a player
+default-rank: "Member"
+
+# true = 1.5K / 2.3M / 4B, false = 1,500,000
 compact-numbers: true
 
-# How high above the head (nametag sits at ~0.0-0.3). Raise if it overlaps the name.
-height: 0.45
+# How high above the head (raise it if it overlaps the vanilla name)
+height: 0.75
 
-# Hide the tag from the player it belongs to (so it doesn't block their own screen)
+# How often it refreshes (20 ticks = 1 second)
+update-interval-ticks: 20
+
+# Hide the tag from the player it belongs to
 hide-from-self: true
 
-# Hide while sneaking, like vanilla nametags
+# Hide while sneaking
 hide-when-sneaking: true
 
 # How far away it can be seen (1.0 = about 64 blocks)
 view-range: 0.6
 
-# Dark box behind the text, 0 (none) - 255 (solid)
+# Dark box behind the text, 0 (none) to 255 (solid)
 background-alpha: 90
 
 messages:
