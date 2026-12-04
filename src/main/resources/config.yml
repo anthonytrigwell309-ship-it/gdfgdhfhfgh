@@ -1,0 +1,30 @@
+# How often the balances refresh (20 ticks = 1 second)
+update-interval-ticks: 20
+
+# What shows above the head. Colors use & codes.
+# Placeholders: %money%  %player%
+format: "&a&l$&f%money%"
+
+# true = 1.5K / 2.3M / 4B,  false = full number like 1,500,000
+compact-numbers: true
+
+# How high above the head (nametag sits at ~0.0-0.3). Raise if it overlaps the name.
+height: 0.45
+
+# Hide the tag from the player it belongs to (so it doesn't block their own screen)
+hide-from-self: true
+
+# Hide while sneaking, like vanilla nametags
+hide-when-sneaking: true
+
+# How far away it can be seen (1.0 = about 64 blocks)
+view-range: 0.6
+
+# Dark box behind the text, 0 (none) - 255 (solid)
+background-alpha: 90
+
+messages:
+  on: "&aMoney tags are now &lON&a."
+  off: "&cMoney tags are now &lOFF&c."
+  reloaded: "&aVexOverhead reloaded."
+  no-economy: "&cNo economy found. Install Vault and an economy plugin (EssentialsX, etc)."
